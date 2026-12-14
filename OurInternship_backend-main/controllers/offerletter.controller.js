@@ -4,7 +4,7 @@ import Student from "../models/Student.js";
 import { sendOfferLetterEmail } from "../utils/sendOfferLetterEmail.js";
 import { deleteFromCloudinaryByUrl } from "../utils/cloudinary.js";   
 
-
+    
 export const verifyOfferLetter = async (req, res) => {
   const student = await Student.findOne({
     applicationId: req.params.applicationId,
